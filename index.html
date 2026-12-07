@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 学习计划工作台</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side">
+    <div class="brand">✦ AI 学习工作台</div>
+    <nav class="side-nav" id="side-nav">
+      <button data-view="today" class="nav-btn">📊 今日</button>
+      <button data-view="plan" class="nav-btn">📋 计划</button>
+      <button data-view="learn" class="nav-btn">📖 学习</button>
+      <button data-view="copilot" class="nav-btn">✦ AI 工坊</button>
+    </nav>
+    <div class="side-plans">
+      <label class="side-label">当前计划</label>
+      <select id="plan-select" class="plan-select" title="切换计划"></select>
+      <button id="btn-new" class="btn-new">＋ 跟 AI 生成新计划</button>
+    </div>
+    <div class="side-foot">
+      <button id="btn-export" class="foot-btn" title="导出全部数据为 JSON 备份">⬇ 备份</button>
+      <button id="btn-import" class="foot-btn" title="从 JSON 备份恢复">⬆ 恢复</button>
+      <button id="btn-settings" class="foot-btn" title="个性化设置">⚙ 设置</button>
+      <input type="file" id="file-import" accept=".json" hidden>
+    </div>
+  </aside>
+  <main id="view" class="view"></main>
+</div>
+<div id="modal-mask" class="modal-mask" hidden>
+  <div id="modal" class="modal"></div>
+</div>
+<div id="settings-mask" class="settings-mask" hidden>
+  <aside id="settings-drawer" class="settings-drawer" role="dialog" aria-label="个性化设置"></aside>
+</div>
+<div id="toast" class="toast" hidden></div>
+<script src="js/settings-store.js"></script>
+<script src="js/seed.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/learn-store.js"></script>
+<script src="js/ko/ko.js"></script>
+<script src="js/ko/ko1.js"></script>
+<script src="js/ko/ko2.js"></script>
+<script src="js/ko/ko3.js"></script>
+<script src="js/ko/ko4.js"></script>
+<script src="js/ko/ko5.js"></script>
+<script src="js/ko/ko6.js"></script>
+<script src="js/ko/ko7.js"></script>
+<script src="js/ko/ko8.js"></script>
+<script src="js/ko/ko9.js"></script>
+<script src="js/ko/ko10.js"></script>
+<script src="js/ko/ko11.js"></script>
+<script src="js/ko/ko12.js"></script>
+<script src="js/views/today.js"></script>
+<script src="js/views/plan.js"></script>
+<script src="js/views/learn.js"></script>
+<script src="js/views/copilot.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
